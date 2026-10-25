@@ -1,0 +1,11 @@
+<div class="row">
+  <div class="col-md-4" ><label>Prix HT</label><input [(ngModel)]="prixHT" class="form-control" type="number"></div>
+  <div class="col-md-4"><label> Quantité</label><input [(ngModel)]="quantite" class="form-control" type="number"></div>
+  <div class="col-md-4"><label> TVA </label><input [(ngModel)]="tva" class="form-control" type="number"></div>
+</div>
+<div class="row">
+  <div class="col-md-4" > Prix unitaire TTC: ${{ prix_unitaire() | number:'1.0-2' }}</div>
+  <div class="col-md-4" > Prix total TTC: ${{ prix_total() | number:'1.0-2' }}</div>
+  <div class="col-md-4" >Discount: ${{ discount() * quantite() | number:'1.0-2' }}</div>
+
+</div>
