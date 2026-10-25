@@ -27,3 +27,8 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+/.idea/.gitignore
+/.idea/gl4AngularRenaissanceTPStarting.iml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/vcs.xml
