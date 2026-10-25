@@ -1,6 +1,6 @@
 import { Component, OnDestroy, ChangeDetectionStrategy } from "@angular/core";
 import { Observable, Subscription, filter, map } from "rxjs";
-import { ToastrService } from "ngx-toastr";
+import { ToastrService } from "@relynn/ngx-toastr";
 
 @Component({
     selector: "app-test-observable",

@@ -8,7 +8,7 @@ import {
   withXhr
 } from "@angular/common/http";
 
-import { ToastrModule } from "ngx-toastr";
+import { ToastrModule } from "@relynn/ngx-toastr";
 
 import { AppComponent } from "./app.component";
 import { FirstComponent } from "./components/first/first.component";

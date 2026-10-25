@@ -1,7 +1,7 @@
 import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { Cv } from '../model/cv';
 import { EmbaucheService } from '../services/embauche.service';
-import { ToastrService } from 'ngx-toastr';
+import { ToastrService } from '@relynn/ngx-toastr';
 
 @Component({
     selector: 'app-cv-card',
