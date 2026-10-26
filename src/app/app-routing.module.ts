@@ -14,7 +14,7 @@ import { DetailsCvComponent } from "./cv/details-cv/details-cv.component";
 import { RhComponent } from "./optimizationPattern/rh/rh.component";
 import {TtcComponent} from "@src/app/ttc/ttc.component";
 
-const routes: Route[] = [
+export const routes: Route[] = [
   { path: "login", component: LoginComponent },
   { path: "rh", component: RhComponent },
   { path: "ttc", component: TtcComponent },
@@ -40,8 +40,3 @@ const routes: Route[] = [
   { path: "**", component: NF404Component },
 ];
 
-@NgModule({
-  imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule],
-})
-export class AppRoutingModule {}
