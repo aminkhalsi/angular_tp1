@@ -1,24 +1,16 @@
-import { Injectable } from '@angular/core';
+import { Injectable, signal } from '@angular/core';
 import { Cv } from '../model/cv';
 
 @Injectable({
   providedIn: 'root',
 })
 export class EmbaucheService {
-  private embauchees: Cv[] = [];
-
-  constructor() {}
+  #embauchees = signal<Cv[]>([]);
 
   /**
-   *
-   * Retourne la liste des embauchees
-   *
-   * @returns CV[]
-   *
+   * La liste des embauchees, exposée en lecture seule
    */
-  getEmbauchees(): Cv[] {
-    return this.embauchees;
-  }
+  embauchees = this.#embauchees.asReadonly();
 
   /**
    *
@@ -29,10 +21,8 @@ export class EmbaucheService {
    * @returns boolean
    */
   embauche(cv: Cv): boolean {
-    if (this.embauchees.indexOf(cv) == -1) {
-      this.embauchees.push(cv);
-      return true;
-    }
-    return false;
+    if (this.#embauchees().includes(cv)) return false;
+    this.#embauchees.update((embauchees) => [...embauchees, cv]);
+    return true;
   }
 }
