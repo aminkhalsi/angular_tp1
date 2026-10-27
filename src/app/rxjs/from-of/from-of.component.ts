@@ -5,7 +5,7 @@ import { from, of } from 'rxjs';
     selector: 'app-from-of',
     templateUrl: './from-of.component.html',
     styleUrls: ['./from-of.component.css'],
-    changeDetection: ChangeDetectionStrategy.Eager,
+    changeDetection: ChangeDetectionStrategy.OnPush,
     standalone: false
 })
 export class FromOfComponent {

@@ -6,7 +6,7 @@ import { FormsModule } from '@angular/forms';
     selector: 'app-mini-word',
     templateUrl: './mini-word.component.html',
     styleUrls: ['./mini-word.component.css'],
-    changeDetection: ChangeDetectionStrategy.Eager,
+    changeDetection: ChangeDetectionStrategy.OnPush,
     imports: [NgStyle, FormsModule]
 })
 export class MiniWordComponent {

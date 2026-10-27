@@ -6,7 +6,7 @@ import { UserListComponent } from '../user-list/user-list.component';
     selector: 'app-rh',
     templateUrl: './rh.component.html',
     styleUrls: ['./rh.component.css'],
-    changeDetection: ChangeDetectionStrategy.Eager,
+    changeDetection: ChangeDetectionStrategy.OnPush,
     imports: [UserListComponent]
 })
 export class RhComponent implements OnInit {
